@@ -67,7 +67,7 @@ function groupRFCsByStatus(rfcs: RFC[]): RFCsByStatus {
 }
 
 // Order statuses logically
-const STATUS_ORDER = ['Active', 'Draft', 'Proposed', 'Accepted', 'Implemented', 'Deprecated', 'Unknown'];
+const STATUS_ORDER = ['Draft', 'Approved', 'Implemented', 'Deferred', 'Deprecated'];
 
 function App() {
   const [rfcs, setRfcs] = useState<RFC[]>([]);
